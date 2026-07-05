@@ -89,7 +89,3 @@ python policy_chatbot.py
 - If information is not found in the PDF, it will respond: "I couldn't find that information in the uploaded PDF."
 - The vector database is built in memory and is not persisted between runs
 - Processing large PDFs may take some time during the initial embedding phase
-
-## License
-
-This project is provided as-is for educational and internal company use.
